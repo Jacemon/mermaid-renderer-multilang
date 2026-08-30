@@ -1,0 +1,17 @@
+key;ru;en;de;es;ja
+fullscreen;Открыть на весь экран;Fullscreen view;Vollbildmodus;Vista de pantalla completa;図の右上ボタンで全画面表示
+copy;Скопировать PNG;Copy to clipboard;In Zwischenablage kopieren;Copiar al portapapeles;コピーボタンで画像をクリップボードへ
+reset;Сбросить зум;Reset zoom;Zoom zurücksetzen;Restablecer zoom;リセット
+close;Закрыть (Esc);Close (Esc);Schließen (Esc);Cerrar (Esc);図の外クリック / Esc で全画面解除
+switchLang;Сменить язык;Switch language;Sprache wechseln;Cambiar idioma;言語切替
+hint;Перетаскивание: перемещение | Колесико: зум | Esc: закрыть;Drag: move | Wheel: zoom | Esc: close;Ziehen: Bewegen | Rad: Zoom | Esc: Schließen;Arrastrar: mover | Rueda: zoom | Esc: cerrar;ドラッグ: 移動  |  ホイール: 拡大縮小  |  Esc / 外側クリック: 閉じる
+popupTitle;Mermaid Схемы;Mermaid Renderer;Mermaid Renderer;Renderizador Mermaid;Mermaid Renderer
+popupSubTitle;Автоматический рендеринг схем;Automated diagram rendering;Automatische Diagramm-Rendering;Renderizado automático de diagramas;図を自動レンダリング
+popupStatus;Статус: Активен;Status: Active;Status: Aktiv;Estado: Activo;ステータス: 有効
+popupHowTo;Инструкция;How to use;Bedienungsanleitung;Instrucciones;操作方法
+popupFs;Полную схему можно открыть кнопкой в правом углу;Click top-right button for fullscreen;Vollbildmodus oben rechts öffnen;Pantalla completa arriba a la derecha;図の右上ボタンで全画面表示
+popupDrag;В полноэкранном режиме: перетаскивание мышкой;Fullscreen: drag to move;Im Vollbildmodus: Ziehen zum Bewegen;Pantalla completa: arrastrar para mover;全画面中: ドラッグで移動
+popupZoom;В полноэкранном режиме: колесико мыши;Fullscreen: wheel to zoom;Im Vollbildmodus: Mausrad zum Zoomen;Pantalla completa: rueda para zoom;全画面中: ホイールで拡大縮小
+popupCopy;Кнопка копирования сохраняет PNG в буфер;Copy button saves PNG to clipboard;Kopieren-Schaltfläche speichert PNG;Botón de copiar guarda PNG en portapapeles;コピーボタンで画像をクリップボードへ
+popupClose;Клик вне схемы или Esc закрывает просмотр;Click outside or Esc to close fullscreen;Klick außerhalb oder Esc zum Schließen;Clic fuera o Esc para cerrar;図の外クリック / Esc で全画面解除
+popupSyntax;Поддерживаемые диаграммы;Supported diagrams;Unterstützte Diagramme;Diagramas soportados;対応記法

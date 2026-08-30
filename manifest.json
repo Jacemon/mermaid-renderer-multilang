@@ -1,0 +1,32 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "icons/icon128.png",
+         "16": "icons/icon16.png",
+         "48": "icons/icon48.png"
+      },
+      "default_popup": "popup.html"
+   },
+   "content_scripts": [ {
+      "css": [ "styles.css" ],
+      "js": [ "mermaid.min.js", "content.js" ],
+      "matches": [ "\u003Call_urls>" ],
+      "run_at": "document_idle"
+   } ],
+   "description": "Automatically detects and renders Mermaid diagrams on any web page. Mermaid Diagram Renderer (Localized) version based on the original extension: https://chromewebstore.google.com/detail/mermaid-diagram-renderer/nkibajfnnjepkifomnfcgoeolhomfbbl",
+   "icons": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+   },
+   "manifest_version": 3,
+   "name": "Mermaid Diagram Renderer (Localized)",
+   "permissions": [ "clipboardWrite" ],
+   "version": "1.0.0",
+   "web_accessible_resources": [
+      {
+      "resources": ["localization.csv"],
+      "matches": ["<all_urls>"]
+      }
+   ]
+}
